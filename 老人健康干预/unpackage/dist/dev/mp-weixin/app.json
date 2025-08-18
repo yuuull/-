@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "pages/navigator/navigator",
+    "pages/index/index",
+    "pages/user/user",
+    "pages/intelligence/intelligence",
+    "pages/fallRisk/fallRisk",
+    "pages/nutrition/nutrition",
+    "pages/GDS15/GDS15",
+    "pages/personalHealth/personalHealth",
+    "pages/physicalSelfCare/physicalSelfCare",
+    "pages/livingAbility/livingAbility",
+    "pages/IADL/IADL"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "老人健康干预",
+    "navigationBarBackgroundColor": "#0bd961",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#4cd964",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/navigator/navigator",
+        "iconPath": "/static/image/home.png",
+        "selectedIconPath": "/static/image/home-h.png"
+      },
+      {
+        "text": "我",
+        "pagePath": "pages/user/user",
+        "iconPath": "/static/image/mine.png",
+        "selectedIconPath": "/static/image/mine-h.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

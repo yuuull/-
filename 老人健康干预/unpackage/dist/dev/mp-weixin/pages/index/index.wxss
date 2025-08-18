@@ -1,0 +1,31 @@
+
+.content {
+	margin:20rpx;
+}
+.page-name{
+	font-size: 36rpx;
+	line-height: 2;
+	text-align: center;
+}
+.question-wrap{
+	margin:20rpx 0;
+}
+.question-title{
+	font-size:28rpx;
+}
+.question-con{
+	margin-left:20rpx;
+}
+.input-text{
+	height: 1.5em;
+	line-height: 1.5em;
+	border: 1rpx solid #d1d1d1;
+	border-radius: 8rpx;
+	padding: 0 6rpx;
+}
+.title {
+	font-size: 36rpx;
+	color: #8f8f94;
+}
+
+

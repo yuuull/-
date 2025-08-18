@@ -1,18 +1,81 @@
 {
 	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
 		{
-			"path": "pages/index/index",
+			"path": "pages/navigator/navigator",
 			"style": {
 				"navigationBarTitleText": "老人健康干预"
 			}
 		},
+
 		{
-			"path" : "pages/user/user",
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "个人生物和社会信息采集表"
+			}
+		},
+		{
+			"path": "pages/user/user",
+			"style": {
+				"navigationBarTitleText": "我"
+			}
+		},
+		{
+			"path" : "pages/intelligence/intelligence",
 			"style" : 
 			{
-				"navigationBarTitleText" : "我"
+				"navigationBarTitleText" : "简易智力状态检查表"
+			}
+		},
+		{
+			"path" : "pages/fallRisk/fallRisk",
+			"style" : 
+			{
+				"navigationBarTitleText" : "跌倒风险筛查表"
+			}
+		},
+		{
+			"path" : "pages/nutrition/nutrition",
+			"style" : 
+			{
+				"navigationBarTitleText" : "营养不良评估表"
+			}
+		},
+		{
+			"path" : "pages/GDS15/GDS15",
+			"style" : 
+			{
+				"navigationBarTitleText" : "抑郁症GDS-15量表"
+			}
+		},
+		{
+			"path" : "pages/personalHealth/personalHealth",
+			"style" : 
+			{
+				"navigationBarTitleText" : "个人健康信息采集表"
+			}
+		},
+		{
+			"path" : "pages/physicalSelfCare/physicalSelfCare",
+			"style" : 
+			{
+				"navigationBarTitleText" : "躯体生活自理量表"
+			}
+		},
+		{
+			"path" : "pages/livingAbility/livingAbility",
+			"style" : 
+			{
+				"navigationBarTitleText" : "老年人自主生活能力评估表"
+			}
+		},
+		{
+			"path" : "pages/IADL/IADL",
+			"style" : 
+			{
+				"navigationBarTitleText" : "工具性日常生活量表"
 			}
 		}
+
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "white",
@@ -24,18 +87,16 @@
 	"tabBar": {
 		"color": "#666",
 		"selectedColor": "#4cd964",
-		"list": [
-			{
-				"text": "首页",
-				"pagePath": "pages/index/index",
-				"iconPath": "/static/image/home.png",
-				"selectedIconPath": "/static/image/home-h.png"
-			},{
-				"text": "我",
-				"pagePath": "pages/user/user",
-				"iconPath": "/static/image/mine.png",
-				"selectedIconPath": "/static/image/mine-h.png"
-			}
-		]
+		"list": [{
+			"text": "首页",
+			"pagePath": "pages/navigator/navigator",
+			"iconPath": "/static/image/home.png",
+			"selectedIconPath": "/static/image/home-h.png"
+		}, {
+			"text": "我",
+			"pagePath": "pages/user/user",
+			"iconPath": "/static/image/mine.png",
+			"selectedIconPath": "/static/image/mine-h.png"
+		}]
 	}
 }
